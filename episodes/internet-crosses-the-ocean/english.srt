@@ -1,0 +1,67 @@
+1
+00:00:00,220 --> 00:00:01,405
+Happy birthday, Anna!
+
+2
+00:00:01,675 --> 00:00:03,635
+She hits send in Chennai.
+
+3
+00:00:03,905 --> 00:00:07,578
+Her brother is in Singapore. There's an ocean between them.
+
+4
+00:00:07,848 --> 00:00:09,864
+So how does her voice get across?
+
+5
+00:00:10,134 --> 00:00:12,928
+Her phone turns the recording into data.
+
+6
+00:00:13,198 --> 00:00:15,164
+The first hop is wireless.
+
+7
+00:00:15,434 --> 00:00:18,734
+Then the data can travel through cables on land,
+
+8
+00:00:18,814 --> 00:00:21,869
+all the way to a landing station on the coast.
+
+9
+00:00:22,139 --> 00:00:24,400
+From here, follow the cable down.
+
+10
+00:00:24,670 --> 00:00:26,735
+It runs along the seabed.
+
+11
+00:00:27,005 --> 00:00:29,162
+Inside are strands of glass.
+
+12
+00:00:29,432 --> 00:00:32,498
+Light travelling through the glass carries the data
+
+13
+00:00:32,578 --> 00:00:34,229
+that describes her voice.
+
+14
+00:00:34,499 --> 00:00:37,567
+One real cable links Chennai and Singapore.
+
+15
+00:00:37,837 --> 00:00:41,650
+On the far shore, the data joins networks on land again.
+
+16
+00:00:41,920 --> 00:00:43,579
+Her brother presses play.
+
+17
+00:00:43,849 --> 00:00:45,034
+Happy birthday, Anna!

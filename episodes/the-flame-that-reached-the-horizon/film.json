@@ -1,0 +1,173 @@
+{
+  "title": "The Flame That Reached the Horizon",
+  "seconds": 45,
+  "fps": 24,
+  "size": [
+    1080,
+    1920
+  ],
+  "voice": {
+    "name": "bm_george",
+    "speed": 0.95
+  },
+  "lines": [
+    {
+      "at": 0.35,
+      "by": 3.95,
+      "say": "This tiny flame is about to save a boat.",
+      "phrases": [
+        "This tiny flame",
+        "is about to",
+        "save a boat."
+      ]
+    },
+    {
+      "at": 4.45,
+      "by": 9.8,
+      "say": "Out there, a fisherman is heading for rocks he can't see.",
+      "phrases": [
+        "Out there,",
+        "a fisherman",
+        "is heading for rocks",
+        "he can't see."
+      ]
+    },
+    {
+      "at": 10.3,
+      "by": 16.9,
+      "say": "But a flame throws light everywhere. Almost none reaches him.",
+      "phrases": [
+        "But a flame throws",
+        "light everywhere.",
+        "Almost none",
+        "reaches him."
+      ]
+    },
+    {
+      "at": 17.15,
+      "by": 20.0,
+      "say": "So, make it brighter? No.",
+      "phrases": [
+        "So, make it",
+        "brighter?",
+        "No."
+      ]
+    },
+    {
+      "at": 20.4,
+      "by": 26.75,
+      "say": "In the 1820s, Augustin Fresnel used rings of glass.",
+      "phrases": [
+        "In the 1820s,",
+        "Augustin Fresnel",
+        "used rings of glass."
+      ],
+      "spoken": "In the 1820s, Augustin Fray-nell used rings of glass."
+    },
+    {
+      "at": 27.15,
+      "by": 30.8,
+      "say": "Each one bends stray light towards the sea.",
+      "phrases": [
+        "Each one bends",
+        "stray light",
+        "towards the sea."
+      ]
+    },
+    {
+      "at": 31.7,
+      "by": 34.9,
+      "say": "Same flame. Now, a beam.",
+      "phrases": [
+        "Same flame.",
+        "Now, a beam."
+      ]
+    },
+    {
+      "at": 40.9,
+      "by": 44.8,
+      "say": "The flame never got brighter. It just stopped being wasted.",
+      "phrases": [
+        "The flame never",
+        "got brighter.",
+        "It just stopped",
+        "being wasted."
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "from": 0,
+      "to": 4,
+      "what": "Macro of a small flame in a dark lamp room",
+      "still": 2
+    },
+    {
+      "id": "02",
+      "from": 4,
+      "to": 10,
+      "what": "A small boat sails towards rocks it cannot see",
+      "still": 7
+    },
+    {
+      "id": "03",
+      "from": 10,
+      "to": 17,
+      "what": "Gold rays escape in every direction",
+      "still": 14
+    },
+    {
+      "id": "04",
+      "from": 17,
+      "to": 20,
+      "what": "Hold on the weak glow",
+      "still": 18.5
+    },
+    {
+      "id": "05",
+      "from": 20,
+      "to": 32.5,
+      "what": "Glass rings close one by one and straighten the rays",
+      "still": 28
+    },
+    {
+      "id": "06",
+      "from": 32.5,
+      "to": 35,
+      "what": "The beam leaves the lighthouse",
+      "still": 34
+    },
+    {
+      "id": "07",
+      "from": 35,
+      "to": 41,
+      "what": "The beam finds the rocks, then the boat turns away",
+      "still": 37.7
+    },
+    {
+      "id": "08",
+      "from": 41,
+      "to": 45,
+      "what": "The same flame, now inside the glass",
+      "still": 43
+    }
+  ],
+  "notes": [
+    {
+      "from": 11,
+      "to": 17,
+      "text": "Light paths simplified"
+    },
+    {
+      "from": 20.8,
+      "to": 31,
+      "text": "Light paths simplified"
+    }
+  ],
+  "cover": {
+    "at": 39.6,
+    "text": "One tiny flame saved this boat",
+    "y": 0.055
+  }
+}

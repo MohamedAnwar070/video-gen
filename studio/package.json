@@ -1,0 +1,1 @@
+{"name":"video-gen-studio","version":"0.1.0","private":true,"scripts":{"studio":"remotion studio src/index.tsx","preview":"remotion render src/index.tsx OceanSignal out/ocean-preview.mp4 --scale=0.5 --concurrency=1"},"dependencies":{"@remotion/cli":"4.0.549","@remotion/media":"4.0.549","react":"19.3.1","react-dom":"19.3.1","remotion":"4.0.549"}}

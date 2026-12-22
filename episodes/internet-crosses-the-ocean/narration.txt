@@ -1,0 +1,7 @@
+In Chennai, a student taps record. “Happy birthday, Anna!” Her brother lives in Singapore. Between their two phones lies an ocean. So how does her voice get across?
+
+Her phone turns the sound into data. The first hop is wireless. From there, the data can travel through a network on land to a cable landing station on the coast.
+
+Now dive below the waves. Inside a cable on the seabed are strands of glass. Light travelling through those strands carries the data that describes her voice.
+
+One real cable links Chennai and Singapore. On the far side, the data travels through networks on land again. Her brother presses play. Above the water, he hears his sister say, “Happy birthday, Anna!”

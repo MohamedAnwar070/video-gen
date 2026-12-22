@@ -1,0 +1,95 @@
+{
+  "frames": 1268,
+  "cues": [
+    {
+      "scene": "send",
+      "text": "Happy birthday, Anna!",
+      "start": 0.22,
+      "end": 1.983
+    },
+    {
+      "scene": "send",
+      "text": "She hits send in Chennai.",
+      "start": 2.563,
+      "end": 4.545458333333333
+    },
+    {
+      "scene": "map",
+      "text": "Her brother is in Singapore. There's an ocean between them.",
+      "start": 4.765458333333333,
+      "end": 9.99075
+    },
+    {
+      "scene": "map",
+      "text": "So how does her voice get across?",
+      "start": 10.21075,
+      "end": 12.893916666666666
+    },
+    {
+      "scene": "radio",
+      "text": "Her phone turns the recording into data.",
+      "start": 13.473916666666666,
+      "end": 16.118666666666666
+    },
+    {
+      "scene": "radio",
+      "text": "The first hop is wireless.",
+      "start": 16.338666666666665,
+      "end": 18.2035
+    },
+    {
+      "scene": "shore",
+      "text": "From there, cables on land can take the data to a landing station on the coast.",
+      "start": 18.4235,
+      "end": 24.045875
+    },
+    {
+      "scene": "dive",
+      "text": "From here, follow the cable down.",
+      "start": 24.265875,
+      "end": 26.676791666666666
+    },
+    {
+      "scene": "dive",
+      "text": "It runs along the seabed.",
+      "start": 27.25679166666667,
+      "end": 29.230791666666665
+    },
+    {
+      "scene": "fiber",
+      "text": "Look inside. Those tiny strands? They're glass.",
+      "start": 29.450791666666667,
+      "end": 34.717
+    },
+    {
+      "scene": "fiber",
+      "text": "Light carries the data for her voice through the glass.",
+      "start": 35.297,
+      "end": 38.88704166666667
+    },
+    {
+      "scene": "arrival",
+      "text": "One real cable links Chennai and Singapore.",
+      "start": 39.10704166666667,
+      "end": 42.17270833333333
+    },
+    {
+      "scene": "arrival",
+      "text": "On the far shore, the data joins networks on land again.",
+      "start": 42.39270833333333,
+      "end": 46.70670833333333
+    },
+    {
+      "scene": "receive",
+      "text": "Her brother presses play.",
+      "start": 46.92670833333333,
+      "end": 48.655833333333334
+    },
+    {
+      "scene": "receive",
+      "text": "Happy birthday, Anna!",
+      "start": 49.23583333333333,
+      "end": 50.99883333333333
+    }
+  ]
+}
