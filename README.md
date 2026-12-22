@@ -115,7 +115,7 @@ The voice is computer generated. Some platforms ask you to say so when you uploa
 | [examples](examples) | The script for your first video |
 | [.claude/skills/script-to-video](.claude/skills/script-to-video) | The `./film` tool, sample scene and instructions for Claude |
 | [.claude/skills/code-to-video-cpp](.claude/skills/code-to-video-cpp) | A library of 3D looks by petergpt, with example clips and code |
-| [.claude/skills/cinematic-ai-film](.claude/skills/cinematic-ai-film) | A separate way to make photoreal films. It uses paid services and `./film` does not need it |
+| [.claude/skills/cinematic-ai-film](.claude/skills/cinematic-ai-film) | A separate way to make photoreal films, by Deser. It uses paid services and `./film` does not need it |
 | [studio](studio) | An earlier film project made with Remotion. `./setup` also keeps the voice files here |
 
 ## Credits and licences
@@ -123,6 +123,9 @@ The voice is computer generated. Some platforms ask you to say so when you uploa
 - [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) by petergpt, MIT. The sample scene and lighthouse film use its base code
 - [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) voice model, Apache 2.0, run with [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx), MIT
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper) for checking the narration, MIT
+- [Cinematic AI film skill](https://dsrx.vercel.app/r/cinematic-ai-film-skill) by Deser. The copy in this project is Deser's work
+- [grill-me and grilling](https://github.com/mattpocock/skills) skills by Matt Pocock
+- [Remotion skill](https://github.com/remotion-dev/skills) by the Remotion team
 - [Inter](https://rsms.me/inter/) typeface, SIL Open Font License
 
-This project's own code has no licence yet. Ask the owner before you reuse it.
+The work listed above belongs to its creators. This project's own code has no licence yet. Ask the owner before you reuse it.
